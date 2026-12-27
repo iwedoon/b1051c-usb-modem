@@ -1,0 +1,6 @@
+# build output, signing key and logs: never publish these
+build/
+/*.apk
+*.idsig
+*.keystore
+logs/

@@ -1,0 +1,1 @@
+package android.net; public final class NetworkScore { public static final class Builder { public Builder setLegacyInt(int i){return this;} public Builder setKeepConnectedReason(int r){return this;} public NetworkScore build(){return null;} } }

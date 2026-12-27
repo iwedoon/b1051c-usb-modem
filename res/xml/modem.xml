@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources><!-- 05c6:98ff (disk mode), 05c6:6001 (modem mode) -->
+    <usb-device vendor-id="1478" product-id="39167" />
+    <usb-device vendor-id="1478" product-id="24577" />
+</resources>
